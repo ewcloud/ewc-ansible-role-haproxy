@@ -3,6 +3,13 @@
 All notable changes to this project are documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.1.2](https://github.com/ewcloud/ewc-ansible-role-haproxy/compare/1.1.1...1.1.2) (2026-04-06)
+
+
+### Bug Fixes
+
+* Rename role metadata file[#3](https://github.com/ewcloud/ewc-ansible-role-haproxy/issues/3) ([7b2d4a0](https://github.com/ewcloud/ewc-ansible-role-haproxy/commit/7b2d4a0be80439180147ca9af5b45bbc123a4ba6))
+
 ## [1.1.1](https://github.com/ewcloud/ewc-ansible-role-haproxy/compare/1.1.0...1.1.1) (2025-12-03)
 
 
