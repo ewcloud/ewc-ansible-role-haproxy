@@ -3,6 +3,13 @@
 All notable changes to this project are documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.1.3](https://github.com/ewcloud/ewc-ansible-role-haproxy/compare/1.1.2...1.1.3) (2026-04-06)
+
+
+### Bug Fixes
+
+* Remove need for OpenStack app cred and Securtiy Group inspection ([#4](https://github.com/ewcloud/ewc-ansible-role-haproxy/issues/4)) ([9d76a52](https://github.com/ewcloud/ewc-ansible-role-haproxy/commit/9d76a52467619c2c17e8772dadbd8a6fa4aca4dc))
+
 ## [1.1.2](https://github.com/ewcloud/ewc-ansible-role-haproxy/compare/1.1.1...1.1.2) (2026-04-06)
 
 
